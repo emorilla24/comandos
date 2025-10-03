@@ -1,0 +1,44 @@
+nmcli connection show
+sudo nmcli connection modify "Conexión cableada 1" ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns 8.8.8.8,8.8.4.4
+sudo nmcli connection down "Conexión cableada 1"
+sudo nmcli connection up "Conexión cableada 1"
+ip addr show
+sudo useradd eribel1
+sudo usermod -aG sudo eribel1
+getent group sudo
+sudo groupadd guest
+sudo useradd juan
+sudo usermod -aG guest juan
+getent group guest
+sudo userdel juan
+sudo userdel eribel1
+sudo groupdel guest
+getent group
+mkdir materia
+cd materia
+vi estudiante.txt
+ls
+chmod 700 estudiante.txt
+ls -l
+  chmod 070 estudiante.txt
+ls -l
+cd ..
+mkdir materia2
+cp materia/estudiante.txt materia2/
+rm -r materia
+rm -r materia2
+clear
+mkdir materia
+cd materia
+vi estudiante.txtl
+schmod 700 estudiante.txt
+ls -l
+chmod 070 estudiante.txt
+ls -l
+chmod 770 estudiante.txt
+cd ..
+mkdir materia2
+cp materia/estudiante.txt materia2/
+ls -l materia2/
+rm -r materia
+ls -l
